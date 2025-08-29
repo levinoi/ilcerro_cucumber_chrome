@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="HomePage" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-08-29T08:49:17.175Z" hostname="Alenchiks-MacBook-Pro.local" time="10.037">
+  <properties/>
+  <testcase name="Verify home page title is displayed" classname="HomePage" time="10.037"/>
+  <system-out><![CDATA[
+@navigate
+?[1mScenario:?[22m Verify home page title is displayed       ?[90m# file:///Users/chaikalis/Tools/FirstCucumberProject/FirstCucumberProject/src/test/resources/features/navigate.feature:4?[39m
+  ?[32m✔?[39m ?[32m?[1mGiven ?[22mUser launches chrome browser?[39m              ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.launch_chrome_browser()?[39m
+  ?[32m✔?[39m ?[32m?[1mWhen ?[22mUser opens ilcarro home page?[39m               ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.open_homePage()?[39m
+  ?[32m✔?[39m ?[32m?[1mThen ?[22mUser verifies home page title is displayed?[39m ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.verify_homePage_title()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser quites browser?[39m                         ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.quite_browser()?[39m
+]]></system-out>
+  <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+</testsuite>
